@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# SQLite Database
+*.db
+*.sqlite3
+
+# Uploads (optional)
+uploads/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Celery
+celerybeat-schedule
+
+# Misc
+*.swp

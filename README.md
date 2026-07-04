@@ -1,0 +1,1 @@
+This is a starter project structure for the CSV Import Service assignment.
